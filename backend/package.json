@@ -1,0 +1,32 @@
+{
+  "name": "devdocs-ai-backend",
+  "version": "1.0.0",
+  "description": "Backend API for DevDocs AI - FastAPI application with RAG capabilities",
+  "main": "api.py",
+  "scripts": {
+    "start": "uvicorn api:app --host 0.0.0.0 --port 8000",
+    "dev": "uvicorn api:app --host 0.0.0.0 --port 8000 --reload",
+    "test": "pytest"
+  },
+  "keywords": [
+    "fastapi",
+    "rag",
+    "openai",
+    "supabase",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^6.10.0",
+    "ws": "^8.18.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@vercel/python": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
