@@ -669,3 +669,4 @@ Storage: Supabase Storage
 
 This architecture enables DevDocs-AI to provide fast, accurate, and contextual answers to documentation questions while supporting advanced features like voice input/output and maintaining user privacy through secure multi-tenancy.
 
+

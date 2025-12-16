@@ -17,3 +17,4 @@ CREATE POLICY "Service role can manage all chunks" ON api_chunks
     FOR ALL USING (auth.jwt() ->> 'role' = 'service_role');
 
 
+
