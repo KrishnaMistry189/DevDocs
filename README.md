@@ -4,10 +4,6 @@
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/devdocs-ai)
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/yourusername/devdocs-ai)
 
-## 🚀 Live Demo
-
-**[Try DevDocs AI Live](https://your-app.vercel.app)**
-
 ## 📖 Overview
 
 DevDocs AI is an AI-powered tool that helps developers interact with large API specifications, SDK manuals, and technical documentation through a chat interface. It uses Retrieval-Augmented Generation (RAG) to combine the benefits of fast information retrieval and large language models.
